@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <form action="" method="post">
+        <div>
+            <label for="txtName">Name</label>
+            <input type="text" id="txtName" placeholder="Enter your full name">
+        </div>
+        <br>
+        <div>
+            <label for="txtAdhaar">Adhaar No:</label>
+            <input type="number" id="txtAdhaar"  placeholder="Enter your UID">
+        </div>
+        <br>
+        <div>
+            <label for="txtDob">Date of Birth:</label>
+            <input type="date" id="txtDob">
+        </div>
+        <br>
+        <div>
+            <label for="txtSub">Sub. Month</label>
+            <input type="month" id="txtSub">
+        </div>
+        <br>
+        <div>
+            <label for="txtEmail">Email:</label>
+            <input type="email" id="txtEmail" placeholder="Enter your email id">
+        </div>
+        <br>
+        <div>
+            <label for="ddlCountry" >Country:</label>
+            <select id="ddlCountry">
+                <option value="" selected>--SELECT--</option>
+                <option value="+91">India</option>
+                <option value="+1">USA</option>
+                <option value="+89">China</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="rbtFemale">Female:</label>
+            <input type="radio" id="rbtFemale" name="gender" checked value="Female">
+            <label for="rbtMale">Male:</label>
+            <input type="radio" id="rbtMale" name="gender"  value="Female">
+        </div>
+        <br>
+        <div>
+            <label for="photo">Browse Photo:</label>
+            <input type="file" id="photo" >
+        </div>
+        <br>
+        <div>
+            <label for="txtPassword" >Password:</label>
+            <input type="password" id="txtPassword" placeholder="enter a password">
+        </div>
+        <br>
+        <div>
+            <label for="chkTandC">Terms and Condiitons:</label>
+            <input  type="checkbox" name="" value="TermsAndConditions" id="chkTandC">
+        </div>
+        <div>
+            <button type="submit">Register</button>
+        </div>
+    </form> 
+</body>
+</html>
